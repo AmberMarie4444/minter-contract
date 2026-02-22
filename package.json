@@ -68,7 +68,7 @@
     "axios-request-throttle": "^1.0.0",
     "dotenv": "^16.0.0",
     "semver": "^7.3.7",
-    "ton": "^11.16.0",
+    "ton": "^13.9.0",
     "ton-contracts": "^3.1.0",
     "ton-crypto": "^3.1.0"
   }
